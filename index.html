@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informe de Resultados — Análisis Toxicológico</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Arial, Helvetica, sans-serif;
+        }
+        body {
+            background-color: #ffffff;
+            padding: 30px;
+            max-width: 850px;
+            margin: 0 auto;
+        }
+        .document-container {
+            border: 2px solid #00529B;
+            background-color: #ffffff;
+            box-shadow: 0 2px 8px rgba(0, 82, 155, 0.08);
+        }
+        .header-top {
+            background-color: #00529B;
+            color: #ffffff;
+            padding: 28px 35px;
+            position: relative;
+        }
+        .header-top h1 {
+            font-size: 24px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            text-align: center;
+        }
+        .header-top p {
+            font-size: 15px;
+            text-align: center;
+            margin-top: 6px;
+            opacity: 0.92;
+        }
+        .subheader-bar {
+            background-color: #78B833;
+            height: 5px;
+        }
+        .content-wrapper {
+            padding: 35px;
+            background-color: #F8FBFE;
+        }
+        .section-block {
+            margin-bottom: 26px;
+        }
+        .section-title {
+            color: #00529B;
+            font-weight: 700;
+            font-size: 16px;
+            padding-bottom: 6px;
+            border-bottom: 1px solid #C4D6E8;
+            margin-bottom: 14px;
+        }
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px 24px;
+        }
+        .info-row {
+            margin-bottom: 8px;
+        }
+        .info-label {
+            font-size: 13px;
+            color: #555555;
+            text-transform: uppercase;
+            letter-spacing: 0.3px;
+        }
+        .info-value {
+            font-size: 15px;
+            color: #222222;
+            font-weight: 500;
+            margin-top: 2px;
+        }
+        .full-width {
+            grid-column: 1 / -1;
+        }
+        .table-container {
+            margin: 25px 0;
+        }
+        .results-table {
+            width: 100%;
+            border-collapse: collapse;
+            border: 1px solid #00529B;
+        }
+        .results-table th {
+            background-color: #00529B;
+            color: #ffffff;
+            font-weight: 600;
+            font-size: 14px;
+            padding: 12px 18px;
+            text-align: left;
+        }
+        .results-table td {
+            border: 1px solid #C4D6E8;
+            padding: 14px 18px;
+            font-size: 15px;
+            color: #333333;
+            background-color: #ffffff;
+        }
+        .results-table .result-negative {
+            color: #2D7200;
+            font-weight: 600;
+        }
+        .conclusion-box {
+            border: 2px solid #78B833;
+            background-color: #E8F4DC;
+            padding: 25px 30px;
+            margin-top: 30px;
+        }
+        .conclusion-title {
+            font-size: 17px;
+            color: #2D7200;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+        .conclusion-text {
+            font-size: 15px;
+            color: #333333;
+            line-height: 1.6;
+        }
+        .signature-section {
+            margin-top: 50px;
+            display: flex;
+            justify-content: space-between;
+        }
+        .signature-block {
+            text-align: center;
+        }
+        .signature-line {
+            border-bottom: 1px solid #333;
+            width: 220px;
+            margin-bottom: 8px;
+        }
+        .signature-text {
+            font-size: 13px;
+            color: #444;
+        }
+        .footer-text {
+            margin-top: 35px;
+            font-size: 12px;
+            color: #666666;
+            line-height: 1.7;
+            text-align: justify;
+        }
+    </style>
+</head>
+<body>
+    <div class="document-container">
+        <div class="header-top">
+            <h1>INFORME DE RESULTADOS DE ANÁLISIS TOXICOLÓGICO</h1>
+            <p>Prueba de Detección de Sustancias de Control en Muestra Biológica</p>
+        </div>
+        <div class="subheader-bar"></div>
+
+        <div class="content-wrapper">
+            <div class="section-block">
+                <h2 class="section-title">I. DATOS DE IDENTIFICACIÓN DEL PACIENTE</h2>
+                <div class="info-grid">
+                    <div class="info-row">
+                        <div class="info-label">Nombre Completo</div>
+                        <div class="info-value">Sergio Sánchez Jiménez</div>
+                    </div>
+                    <div class="info-row">
+                        <div class="info-label">Edad</div>
+                        <div class="info-value">32 años</div>
+                    </div>
+                    <div class="info-row">
+                        <div class="info-label">CURP</div>
+                        <div class="info-value">SAJS940918HVZNM07</div>
+                    </div>
+                    <div class="info-row">
+                        <div class="info-label">Fecha de Nacimiento</div>
+                        <div class="info-value">18 de Septiembre de 1994</div>
+                    </div>
+                    <div class="info-row full-width">
+                        <div class="info-label">Domicilio</div>
+                        <div class="info-value">Magdalena S/N, Amatlán de los Reyes, Código Postal 94945, Córdoba, Veracruz de Ignacio de la Llave</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-block">
+                <h2 class="section-title">II. INFORMACIÓN DE LA MUESTRA Y ANÁLISIS</h2>
+                <div class="info-grid">
+                    <div class="info-row">
+                        <div class="info-label">Fecha de Toma de Muestra</div>
+                        <div class="info-value">19 de Diciembre de 2026</div>
+                    </div>
+                    <div class="info-row">
+                        <div class="info-label">Tipo de Muestra</div>
+                        <div class="info-value">Orina</div>
+                    </div>
+                    <div class="info-row">
+                        <div class="info-label">Fecha de Emisión de Resultados</div>
+                        <div class="info-value">19 de Diciembre de 2026</div>
+                    </div>
+                    <div class="info-row">
+                        <div class="info-label">Vigencia</div>
+                        <div class="info-value">19 de Marzo de 2027</div>
+                    </div>
+                    <div class="info-row">
+                        <div class="info-label">Examen Solicitado</div>
+                        <div class="info-value">Perfil Toxicológico de 4 Paneles</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-block">
+                <h2 class="section-title">III. RESULTADOS DEL ANÁLISIS</h2>
+                <p style="font-size:14px; color:#555; margin-bottom:12px;">Los resultados a continuación corresponden a las sustancias analizadas mediante métodos de detección cualitativa:</p>
+                
+                <div class="table-container">
+                    <table class="results-table">
+                        <thead>
+                            <tr>
+                                <th style="width:60%;">Sustancia / Grupo de Sustancias</th>
+                                <th style="width:40%; text-align:center;">Resultado</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Anfetaminas:</strong> Estimulantes del sistema nervioso central</td>
+                                <td class="result-negative" style="text-align:center;">NEGATIVO</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Cocaína y Metabolitos:</strong> Derivados del alcaloide de coca</td>
+                                <td class="result-negative" style="text-align:center;">NEGATIVO</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Marihuana (Cannabis):</strong> Metabolitos del Tetrahidrocannabinol</td>
+                                <td class="result-negative" style="text-align:center;">NEGATIVO</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Opiáceos:</strong> Opio, morfina, codeína y derivados</td>
+                                <td class="result-negative" style="text-align:center;">NEGATIVO</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="conclusion-box">
+                <h3 class="conclusion-title">CONCLUSIÓN GENERAL</h3>
+                <p class="conclusion-text">Del análisis cualitativo practicado a la muestra proporcionada por el paciente, <strong>no se detectó presencia</strong> de ninguna de las sustancias de control incluidas en este perfil. Los resultados obtenidos se encuentran dentro de los límites de detección considerados como negativos para sustancias prohibidas.</p>
+            </div>
+
+            <div class="signature-section">
+                <div class="signature-block">
+                    <div class="signature-line"></div>
+                    <div class="signature-text">Firma del Responsable del Laboratorio</div>
+                </div>
+                <div class="signature-block">
+                    <div class="signature-line"></div>
+                    <div class="signature-text">Sello y Firma de Validación</div>
+                </div>
+            </div>
+
+            <div class="footer-text">
+                <strong>Nota importante:</strong> Este informe corresponde exclusivamente a la muestra biológica analizada y al momento de su recolección. Los resultados fueron obtenidos mediante métodos de inmunoensayo validados; en caso de resultado positivo se recomienda confirmación mediante técnica de cromatografía. Este documento no constituye certificado médico oficial sin el sello y la firma autógrafa del personal autorizado del laboratorio. Copia digital válida únicamente con verificación de código de autenticidad.
+            </div>
+        </div>
+    </div>
+</body>
+</html>
